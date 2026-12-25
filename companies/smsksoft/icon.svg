@@ -1,0 +1,11 @@
+<svg data-v-fde0c5aa="" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" class="iconLeftSlogan">
+  <defs data-v-fde0c5aa="">
+    <linearGradient data-v-fde0c5aa="" gradientTransform="rotate(25)" id="d2b4c748-5fbc-4e74-ac51-56663b0df031" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop data-v-fde0c5aa="" offset="0%" stop-color="#000A68" stop-opacity="1"/>
+      <stop data-v-fde0c5aa="" offset="100%" stop-color="#00C4EE" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <g data-v-fde0c5aa="" id="66ad4e87-68e9-47a0-bf63-a15fd66b3883" stroke="none" fill="url(#d2b4c748-5fbc-4e74-ac51-56663b0df031)">
+    <path d="M0 16.024L15.976 32 32 15.976 16.024 0 0 16.024zm15.989 7.323l-7.336-7.336 14.694-.022-7.358 7.358z"/>
+  </g>
+</svg>

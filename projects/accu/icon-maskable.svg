@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Hand-authored hanko seal mark for accu, the maskable variant.
+       Background full bleed in the calmextreme base-100 paper tone
+       (#EDF7FD, the manifest background_color); the seal is the same
+       hand-drawn path as logo.svg scaled 0.769 about the center, so
+       the silhouette (512 side 312 becomes 240) keeps its corners at
+       120*sqrt(2) = 170px from the center, inside the central 80% safe
+       zone radius of 204.8px on the 512 grid. Same geometry and
+       provenance as icon.svg; see logo.svg. -->
+  <rect width="512" height="512" fill="#EDF7FD"/>
+  <path
+    fill="#EB471F"
+    fill-rule="evenodd"
+    transform="translate(256 256) scale(0.769) translate(-256 -256)"
+    d="M 152 102 C 224 96 296 98 364 104 C 392 108 408 128 410 158 C 416 244 414 322 406 366 C 402 392 384 408 356 410 C 278 418 196 414 144 406 C 116 402 102 384 100 352 C 94 266 96 182 102 140 C 106 116 126 104 152 102 Z M 178 164 C 206 162 240 162 262 164 C 276 166 284 172 285 186 C 288 234 288 288 285 330 C 284 346 276 353 262 355 C 238 358 204 357 184 354 C 170 352 163 344 162 328 C 159 274 159 222 163 184 C 165 170 170 165 178 164 Z M 208 208 C 222 206 234 207 240 210 C 245 232 245 288 241 304 C 237 311 228 312 218 310 C 210 309 205 304 204 294 C 201 262 202 228 205 214 C 206 209 206 208 208 208 Z M 292 142 C 284 142 279 145 278 152 C 276 178 276 220 277 254 C 277 300 277 344 278 364 C 279 372 284 375 292 375 C 310 377 330 376 340 373 C 348 370 351 362 351 348 C 354 296 354 210 351 162 C 350 150 344 143 332 142 C 320 141 304 142 292 142 Z" />
+</svg>
